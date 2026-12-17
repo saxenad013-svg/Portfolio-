@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Devashish Saxena | Software Developer</title>
+<meta name="description" content="Portfolio of Devashish Saxena, a Diploma in Computer Engineering student in Nagpur working with Python, web scraping and AI-assisted extraction.">
+<style>
+:root{--bg:#06141f;--panel:#0c2231;--line:#1c4256;--text:#f2fbfd;--muted:#a9c4cf;--cyan:#2ee6e0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:"Segoe UI",system-ui,sans-serif;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22360%22%20height%3D%22360%22%20fill%3D%22none%22%20stroke%3D%22%232ee6e0%22%20stroke-opacity%3D%22.13%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%3Cpath%20d%3D%22M30%2040h70v45H30zM18%2093h94l-6%208H24z%22/%3E%0A%3Crect%20x%3D%22175%22%20y%3D%2225%22%20width%3D%2234%22%20height%3D%2262%22%20rx%3D%226%22/%3E%3Cpath%20d%3D%22M186%2079h12%22/%3E%0A%3Cpath%20d%3D%22M255%2045h75v50h-75zM285%2095l-4%2015h22l-4-15M272%20110h40%22/%3E%0A%3Crect%20x%3D%2245%22%20y%3D%22160%22%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%224%22/%3E%3Cpath%20d%3D%22M59%20174h20v20H59zM57%20160v-12M69%20160v-12M81%20160v-12M57%20208v12M69%20208v12M81%20208v12M45%20172H33M45%20184H33M45%20196H33M93%20172h12M93%20184h12M93%20196h12%22/%3E%0A%3Cpath%20d%3D%22M160%20155h55v18h-55zM160%20179h55v18h-55zM160%20203h55v18h-55zM169%20164h4M169%20188h4M169%20212h4%22/%3E%0A%3Crect%20x%3D%22260%22%20y%3D%22180%22%20width%3D%2282%22%20height%3D%2236%22%20rx%3D%225%22/%3E%3Cpath%20d%3D%22M269%20190h2M281%20190h2M293%20190h2M305%20190h2M317%20190h2M329%20190h2M281%20205h40%22/%3E%0A%3Crect%20x%3D%2240%22%20y%3D%22275%22%20width%3D%2230%22%20height%3D%2246%22%20rx%3D%2215%22/%3E%3Cpath%20d%3D%22M55%20283v10%22/%3E%0A%3Cpath%20d%3D%22M155%20300a17%2017%200%200%201%204-33a24%2024%200%200%201%2045%204a15%2015%200%200%201-3%2029zM270%20280l-20%2018l20%2018M305%20280l20%2018l-20%2018M294%20272l-12%2052%22/%3E%0A%3Cpath%20d%3D%22M112%20130h25l15-15M228%20130h20l12%2014h20M110%20255h30M230%20250v22h22%22/%3E%0A%3Ccircle%20cx%3D%22155%22%20cy%3D%22112%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%22283%22%20cy%3D%22144%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%22143%22%20cy%3D%22255%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%22255%22%20cy%3D%22272%22%20r%3D%223%22/%3E%0A%3C/svg%3E"),radial-gradient(900px 500px at 85% 0,#0b3a4a,transparent) var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--cyan)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.wrap{width:min(1040px,100% - 40px);margin:auto}
+header{position:sticky;top:0;background:#06141ff2;border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:64px;flex-wrap:wrap}
+.logo{font-weight:800;text-decoration:none;color:var(--text)}
+nav ul{display:flex;gap:24px;list-style:none}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--cyan)}
+#menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:6px 14px;border-radius:6px;font:inherit}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:80px 0}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.02;letter-spacing:-.03em}
+.role{font-size:1.25rem;color:var(--cyan);margin:14px 0}
+.hero p{color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 16px}
+.btn{padding:11px 20px;border:1px solid var(--cyan);border-radius:8px;text-decoration:none;font-weight:600}
+.btn:hover{background:#2ee6e022}
+.solid,.solid:hover{background:var(--cyan);color:var(--bg)}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+.flow{list-style:none;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}
+.flow li{border-left:2px solid var(--cyan);padding:0 0 20px 18px;position:relative}
+.flow li:last-child{padding-bottom:0;border-color:transparent}
+.flow li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--cyan)}
+.flow small{display:block;color:var(--muted)}
+.flow-title{margin-bottom:16px;font-weight:700}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:1.8rem;margin-bottom:22px}
+h3{font-size:1.15rem}
+.text{max-width:70ch;color:var(--muted)}
+.skills{display:grid;grid-template-columns:200px 1fr;gap:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:3px 12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px}
+.card:hover{border-color:var(--cyan)}
+.card p,.card ul{color:var(--muted);margin:12px 0}
+.card ul{padding-left:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.two ul{padding-left:20px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
+@media(max-width:760px){
+ #menu{display:block}
+ .js nav ul{display:none}
+ nav ul{width:100%;flex-direction:column;gap:12px;padding:12px 0}
+ .js nav ul.open{display:flex}
+ .hero,.two{grid-template-columns:1fr}
+ .hero{padding:48px 0}
+ .skills{grid-template-columns:1fr;gap:6px}
+ .skills .tags{margin-bottom:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<header>
+<nav class="wrap" aria-label="Main">
+ <a class="logo" href="#home">Devashish Saxena</a>
+ <button id="menu" aria-expanded="false" aria-controls="navlist">Menu</button>
+ <ul id="navlist">
+  <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+  <li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+ </ul>
+</nav>
+</header>
+
+<main>
+<div class="wrap hero" id="home">
+ <div>
+  <h1>Devashish Saxena</h1>
+  <p class="role">Aspiring Software Developer | Computer Engineering Student</p>
+  <p>I’m a final-year diploma student in Nagpur, building Python tools that collect web content and use AI to pull out information.</p>
+  <div class="actions">
+   <a class="btn solid" href="#projects">View My Projects</a>
+   <a class="btn" href="#contact">Contact Me</a>
+  </div>
+  <div class="links">
+   <a href="https://github.com/saxenad013-svg" target="_blank" rel="noopener">GitHub</a>
+   <a href="https://www.linkedin.com/in/devashish-saxena-149433273" target="_blank" rel="noopener">LinkedIn</a>
+   <!-- Resume: upload your PDF, then add <a href="YOUR-RESUME-LINK">Resume</a> here -->
+  </div>
+ </div>
+ <div class="flow">
+  <p class="flow-title">How my AI Website Scraper works</p>
+  <ol style="list-style:none">
+   <li>Open the page<small>Selenium with Bright Data Browser API</small></li>
+   <li>Clean the content<small>HTML parsing of the retrieved DOM</small></li>
+   <li>Ask in plain language<small>Ollama answers the extraction prompt</small></li>
+  </ol>
+ </div>
+</div>
+
+<section id="about"><div class="wrap">
+ <h2>About me</h2>
+ <p class="text">I’m studying for a Diploma in Computer Engineering at JD College of Engineering and Management. My project work focuses on Python-based web scraping and AI-assisted information extraction. I also completed a 3-month summer internship training program at Legal Data Forensic. I’m looking for an internship or entry-level software developer role where I can contribute to practical projects and keep learning.</p>
+</div></section>
+
+<section id="skills"><div class="wrap">
+ <h2>Technical skills</h2>
+ <div class="skills">
+  <h3>Programming languages</h3><div class="tags"><span>Python</span><span>C</span></div>
+  <h3>Web development</h3><div class="tags"><span>HTML</span><span>Streamlit</span><span>Node.js</span></div>
+  <h3>Data extraction</h3><div class="tags"><span>Selenium</span><span>BeautifulSoup</span><span>Bright Data Browser API</span></div>
+  <h3>AI / LLM</h3><div class="tags"><span>Ollama</span></div>
+  <h3>Databases</h3><div class="tags"><span>MongoDB</span></div>
+  <h3>Tools</h3><div class="tags"><span>Linux</span><span>Autopsy</span></div>
+ </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+ <h2>Featured project</h2>
+ <article class="card">
+  <h3>AI Website Scraper</h3>
+  <p><strong>Problem:</strong> finding specific information in raw website content takes manual reading.</p>
+  <ul>
+   <li>Python and Streamlit app to collect and inspect website content.</li>
+   <li>Selenium and Bright Data Browser API to load pages and retrieve the DOM.</li>
+   <li>Content cleaning, then Ollama to answer natural-language extraction prompts.</li>
+  </ul>
+  <div class="tags"><span>Python</span><span>Streamlit</span><span>Selenium</span><span>Bright Data</span><span>Ollama</span></div>
+  <!-- Replace with the project repository link when ready -->
+  <p><a href="https://github.com/saxenad013-svg" target="_blank" rel="noopener">See my GitHub profile</a></p>
+ </article>
+</div></section>
+
+<section id="education"><div class="wrap">
+ <h2>Education</h2>
+ <h3>Diploma in Computer Engineering</h3>
+ <p class="text">JD College of Engineering and Management, expected 2027</p>
+</div></section>
+
+<section id="experience"><div class="wrap two">
+ <div>
+  <h2>Internship</h2>
+  <h3>Summer Internship Training Program</h3>
+  <p>Legal Data Forensic, Nagpur<br>1 June 2026 to 31 August 2026 (3 months)<br>Certificate of completion issued 14 September 2026</p>
+  <p class="text">Practical exposure to Linux, Autopsy, Node.js and MongoDB, including digital-forensics and development tools.</p>
+ </div>
+ <div>
+  <h2>Certifications</h2>
+  <ul>
+   <li><a href="https://www.credly.com/go/e3GjGMxv" target="_blank" rel="noopener">Craft Precise Prompts for AI Models (verify)</a></li>
+   <li>Artificial Intelligence Fundamentals</li>
+   <li>Project Management Fundamentals</li>
+   <li>Career Management Essentials</li>
+  </ul>
+  <p class="text">IBM SkillsBuild, December 2026</p>
+ </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <h2>Contact me</h2>
+ <p class="text">I’m open to internships and entry-level software developer roles.</p>
+ <div class="actions"><a class="btn solid" href="mailto:saxenad013@gmail.com">Email saxenad013@gmail.com</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <span>© <span id="year"></span> Devashish Saxena</span>
+ <span class="links">
+  <a href="https://github.com/saxenad013-svg" target="_blank" rel="noopener">GitHub</a>
+  <a href="https://www.linkedin.com/in/devashish-saxena-149433273" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="#top">Back to top</a>
+ </span>
+</div></footer>
+
+<script>
+document.documentElement.classList.add('js');
+document.getElementById('year').textContent = new Date().getFullYear();
+const btn = document.getElementById('menu'), list = document.getElementById('navlist');
+function setMenu(open){ list.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); }
+btn.addEventListener('click', () => setMenu(!list.classList.contains('open')));
+list.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+</script>
+</body>
+</html>
